@@ -10,7 +10,7 @@
 
 ## Установка и запуск
 1. Скачайте или клонируйте репозиторий проекта:
-   `git clone https://github.com/Quartziann/electronic-library-is.git`
+   `git clone https://github.com/quaviann/electronic-library-is.git`
 2. Перейдите в папку проекта:
    `cd electronic-library-is`
 3. Запустите приложение:
